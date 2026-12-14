@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/background_light">
+
+    <TextView
+        style="@style/TitrePage"
+        android:text="Bienvenue sur gestionU"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plateforme de gestion des étudiants"
+        android:textColor="@color/text_gray"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnNavAccueil"
+        style="@style/BoutonPrincipal"
+        android:text="Barre Accueil (Actualiser)" />
+
+    <Button
+        android:id="@+id/btnNavConnexion"
+        style="@style/BoutonPrincipal"
+        android:text="Barre Connexion" />
+
+    <Button
+        android:id="@+id/btnNavInscription"
+        style="@style/BoutonPrincipal"
+        android:text="Barre Inscriptions" />
+
+    <Button
+        android:id="@+id/btnNavRecherche"
+        style="@style/BoutonPrincipal"
+        android:text="Barre Recherche" />
+
+    <Button
+        android:id="@+id/btnNavDetails"
+        style="@style/BoutonPrincipal"
+        android:backgroundTint="@color/primary_blue"
+        android:text="Détails des étudiants" />
+
+</LinearLayout>
